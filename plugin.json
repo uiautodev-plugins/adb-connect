@@ -1,4 +1,5 @@
 {
+  "id": "adb-connect",
   "name": "Adb Connect",
   "description": "generate adb connect address",
   "version": "0.0.9",
