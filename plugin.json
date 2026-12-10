@@ -4,6 +4,7 @@
   "description": "generate adb connect address",
   "version": "0.0.9",
   "main": "index.html",
+  "height": 60,
   "platforms": ["android"]
 }
 
